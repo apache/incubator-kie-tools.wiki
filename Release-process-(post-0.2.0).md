@@ -14,7 +14,7 @@
 > These steps are temporary until we figure out how to download the editors during the build.
 >  1. Copy WAR contents of editors to unpacked-gwt-editors
 >  1. `git add -f yarn.lock`
->  1. `git add -f unpacked-gwt-editors/bpmn unpacked-gwt-editors/dmn`
+>  1. `git add -f packages/unpacked-gwt-editors/bpmn packages/unpacked-gwt-editors/dmn`
 >  1. `git commit -am "yarn.lock and unpacked editors"`
 
 3
