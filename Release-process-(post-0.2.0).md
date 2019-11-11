@@ -12,9 +12,9 @@
 2
 ---
 > These steps are temporary until we figure out how to download the editors during the build.
->  1. Copy WAR contents of editors to unpacked-gwt-editors
+>  1. Copy WAR contents of editors to kie-bc-editors-unpacked
 >  1. `git add -f yarn.lock`
->  1. `git add -f packages/unpacked-gwt-editors/bpmn packages/unpacked-gwt-editors/dmn`
+>  1. `git add -f packages/kie-bc-editors-unpacked/bpmn packages/kie-bc-editors-unpacked/dmn`
 >  1. `git commit -am "yarn.lock and unpacked editors"`
 
 3
@@ -45,4 +45,4 @@
 > > 	1. Release {version}
 > > 	2. Bump version to {next-version}
 
-> >  You should also have a tag called `{version}` with non-empty `packages/unpacked-gwt-editors/[bpmn/dmn]` folders and a `yarn.lock` on the repository root dir.
+> >  You should also have a tag called `{version}` with non-empty `packages/kie-bc-editors-unpacked/[bpmn/dmn]` folders and a `yarn.lock` on the repository root dir.
