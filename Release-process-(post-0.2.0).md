@@ -13,9 +13,8 @@
 ---
 > These steps are temporary until we figure out how to download the editors during the build.
 >  1. Copy WAR contents of editors to kie-bc-editors-unpacked
->  1. `git add -f yarn.lock`
 >  1. `git add -f packages/kie-bc-editors-unpacked/bpmn packages/kie-bc-editors-unpacked/dmn`
->  1. `git commit -am "yarn.lock and unpacked editors"`
+>  1. `git commit -am "unpacked editors"`
 
 3
 ---
