@@ -25,7 +25,7 @@
 1. Change the `target` branch for the release to `{version}-prerelease`
 1. Write the release text
 1. Publish release  ⟶ **⚠ This will trigger a GitHub Workflow**
-> >  This Workflow will finish updating `kogito-online` GitHub Page. That means updating the `/editors/latest` URI to point to the version that was just release.
+> >  This Workflow will finish updating `kogito-online` GitHub Page. That means updating the `/editors/latest` URI to point to the version that was just released.
 
 > >  It will also **publish the artifacts to NPM, so it cannot be re-run**. 
 
