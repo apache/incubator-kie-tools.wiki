@@ -2,12 +2,12 @@
 1
 ---
 1. Make sure you're on the `master` branch and have no changes.
+1. `git checkout -b {version}-prerelease`
 1. Run `yarn run update-version-to {version}`
 1. Update README.md of `vscode-extension-pack-kogito-kie-editors` with the release notes.
 1. `yarn run init && yarn run build:prod`
 1. `git add .`
 1. `git commit -am "Release {version}"`
-1. `git checkout -b {version}-prerelease`
 
 2
 ---
