@@ -18,7 +18,7 @@ From this version on, we're ***not*** merging our `prerelease` branch back to `m
 1. `git checkout -b bump-version-to-{new-version}`
 1. `yarn run update-version-to {new-version}`
 1. `git add .`
-1. `git commit -am "Bump version to {new-version}`
+1. `git commit -am "Bump version to {new-version}"`
 1. `git push`
 1. Open a PR.
 
