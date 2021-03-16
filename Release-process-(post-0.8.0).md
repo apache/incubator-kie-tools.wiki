@@ -5,7 +5,7 @@ From this version on, we're ***not*** merging our `prerelease` branch back to `m
 1. Make sure you're on the `master` branch and have no changes.
 1. `git checkout -b {version}-prerelease`
 1. (optional) Run `yarn run update-version-to {version}`. Usually `master` already has the correct version of the next release, but if not, update it accordingly.
-1. (optional) Update root `package.json` with the version to be used for BPMN, DMN and SceSim editors. Usually `master` points to a `*-SNAPSHOT` version of the Editors. Releases should be done with `*.Final` versions.
+1. (optional) Update root `package.json` with the version to be used for BPMN, DMN and SceSim editors. Usually `master` points to a `*-SNAPSHOT` version of the Editors. Releases should be done with `*-Final` versions.
 1. `yarn run init && yarn run build:prod`
 1. `git add .`
 1. `git commit -am "Release {version}"`
