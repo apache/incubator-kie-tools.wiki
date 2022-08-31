@@ -1,1 +1,1 @@
-Welcome to the kogito-tooling wiki!
+Welcome to the kie-tools wiki!
