@@ -1,4 +1,9 @@
-# **NOTE ⚠️**
+
+#
+#
+# 🔴 Please refer to `RELEASE_PROCESS.md` direct on the code.
+
+## **NOTE ⚠️**
 From this version on, we're ***not*** merging our `prerelease` branch back to `master`. That means that every bug fix that happens on the `prerelease` branch should be cherry-picked to `master` as well.
 
 ## 1. Create the `prerelease` branch.
